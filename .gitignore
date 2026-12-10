@@ -1,0 +1,12 @@
+# Python cache & logs
+__pycache__/
+*.py[cod]
+*.log
+
+# Local user-specific configuration & generated native host manifest
+queue-server/queue_config.json
+queue-server/com.ytdlp.trimmer.json
+
+# OS files
+.DS_Store
+Thumbs.db
